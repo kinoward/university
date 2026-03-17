@@ -1,72 +1,72 @@
 # CLAUDE.md
 
-This file provides guidance for AI assistants working with this repository.
+本文件为 AI 助手提供关于此仓库的使用指南。
 
-## Repository Overview
+## 仓库简介
 
-This is a personal academic documentation repository used to store university coursework materials. It contains experiment reports, study notes, and review materials primarily for electronics and semiconductor engineering courses. All content is written in Simplified Chinese.
+这是一个个人学术文档仓库，用于存放大学课程相关材料，主要包括电子与半导体工程课程的实验报告、学习笔记和复习资料。所有内容均以简体中文编写。
 
-## Repository Structure
+## 仓库结构
 
 ```
 university/
-├── README.md                          # Brief project description (Chinese)
-├── CLAUDE.md                          # This file
-├── 2017年12月实验报告/                 # December 2017 Experiment Reports
-│   ├── EDA实验报告.md                 # EDA (Electronic Design Automation) report
-│   ├── PCB实验报告.md                 # PCB design experiment report
-│   └── 半导体器件实验.md              # Semiconductor device experiments
-└── 201801/                            # January 2018 Materials
-    └── 光电子复习题.md                # Photonics review questions
+├── README.md                          # 项目简介
+├── CLAUDE.md                          # 本文件
+├── 2017年12月实验报告/                 # 2017年12月实验报告合集
+│   ├── EDA实验报告.md                 # 电子设计自动化实验报告
+│   ├── PCB实验报告.md                 # PCB设计实验报告
+│   └── 半导体器件实验.md              # 半导体器件实验报告
+└── 201801/                            # 2018年1月学习资料
+    └── 光电子复习题.md                # 光电子学复习题
 ```
 
-### Directory Naming Convention
+### 目录命名规范
 
-Directories are named by semester/time period:
-- `YYYY年MM月...` format for dated collections (e.g., `2017年12月实验报告`)
-- `YYYYMM` format for monthly materials (e.g., `201801`)
+目录按学期或时间段命名：
+- `YYYY年MM月...` 格式用于带日期的文档合集（如 `2017年12月实验报告`）
+- `YYYYMM` 格式用于月度资料（如 `201801`）
 
-## Content Types
+## 文档类型
 
-- **实验报告 (Experiment Reports)**: Lab reports documenting experiments, procedures, and results
-- **复习题 (Review Questions)**: Study materials and review questions for exams
-- **复习资料 (Review Materials)**: General study resources
+- **实验报告**：记录实验过程、步骤与结果的实验室报告
+- **复习题**：考试备考的习题与练习材料
+- **复习资料**：综合性学习资源与复习资料
 
-## Working with This Repository
+## 使用指南
 
-### Adding New Materials
+### 添加新材料
 
-1. Create a new directory following the naming convention appropriate for the time period or course
-2. Add Markdown (`.md`) files for new documents
-3. Use descriptive Chinese filenames that reflect the content
+1. 按照命名规范创建对应时间段或课程的新目录
+2. 添加 Markdown（`.md`）格式的新文档
+3. 文件名使用能反映内容的中文名称
 
-### File Format
+### 文件格式
 
-All documents use Markdown format (`.md`). There is no build process, compilation, or test suite — this is a pure documentation repository.
+所有文档均使用 Markdown 格式（`.md`）。本仓库为纯文档仓库，无需编译、构建或测试流程。
 
-### Commit Message Style
+### 提交信息风格
 
-Based on existing history, commit messages are written in Chinese and are brief:
-- `add 光电子复习资料` — adding new materials
-- `更改了文件结构` — structural changes
-- `返璞归真` — reverting/simplifying
+根据历史记录，提交信息以中文为主，简洁明了，例如：
+- `add 光电子复习资料` — 添加新资料
+- `更改了文件结构` — 调整目录结构
+- `返璞归真` — 回退或简化操作
 
-## No Build, Test, or Lint Steps
+## 无构建、测试与代码检查
 
-This repository has:
-- No package manager (no `package.json`, `pyproject.toml`, etc.)
-- No build system
-- No test framework
-- No linting or formatting tools
+本仓库不包含以下内容：
+- 包管理器（无 `package.json`、`pyproject.toml` 等）
+- 构建系统
+- 测试框架
+- 代码检查或格式化工具
 
-There are no commands to run for building, testing, or linting.
+无需运行任何构建、测试或检查命令。
 
-## Git Workflow
+## Git 工作流
 
-- **Main branch**: `master`
-- **Feature branches**: Use `claude/<description>` naming pattern
-- Remote: configured via local proxy
+- **主分支**：`master`
+- **功能分支**：使用 `claude/<描述>` 命名格式
+- 远程仓库通过本地代理配置
 
-## Language
+## 语言规范
 
-All document content is in **Simplified Chinese (简体中文)**. Commit messages and filenames also use Chinese where appropriate.
+所有文档内容使用**简体中文**编写，提交信息和文件名在适当时也使用中文。
